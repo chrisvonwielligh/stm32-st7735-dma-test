@@ -1,0 +1,20 @@
+# STM32CubeIDE + build
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.lst
+*.d
+
+# Cube auto-generated folders
+.settings/
+.metadata/
+ipch/
+*.launch
+
+# OS-specific
+.DS_Store
+Thumbs.db
